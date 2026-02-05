@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TANTARZ 2026 Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #1d2671, #c33764);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 450px;
+            margin: 30px auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1d2671;
+            margin-bottom: 5px;
+        }
+
+        h3 {
+            text-align: center;
+            color: #555;
+            margin-top: 0;
+        }
+
+        label {
+            font-weight: bold;
+            margin-top: 12px;
+            display: block;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        .gender-group {
+            margin-top: 5px;
+        }
+
+        .gender-group input {
+            width: auto;
+        }
+
+        .sessions {
+            background: #f4f6f8;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        .sessions h2 {
+            text-align: center;
+            color: #c33764;
+        }
+
+        .session {
+            margin-top: 10px;
+            padding: 10px;
+            background: #ffffff;
+            border-left: 5px solid #1d2671;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 20px;
+            background: #1d2671;
+            color: white;
+            border: none;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #c33764;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>TANTARZ 2026</h1>
+    <h3>Event Registration Form</h3>
+
+    <form>
+        <label>College Name</label>
+        <input type="text" required>
+
+        <label>Name</label>
+        <input type="text" required>
+
+        <label>Email ID</label>
+        <input type="email" required>
+
+        <label>WhatsApp Number</label>
+        <input type="tel" required>
+
+        <label>Department</label>
+        <input type="text" required>
+
+        <label>Year</label>
+        <select required>
+            <option value="">Select Year</option>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+            <option>4th Year</option>
+        </select>
+
+        <label>Gender</label>
+        <div class="gender-group">
+            <input type="radio" name="gender" required> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+        </div>
+
+        <label>Category</label>
+        <select required>
+            <option value="">Select Category</option>
+            <option>Tech</option>
+            <option>Non-Tech</option>
+        </select>
+
+        <!-- Sessions Section -->
+        <div class="sessions">
+            <h2>Event Sessions</h2>
+
+            <div class="session">
+                <strong>Session 1:</strong> Coding Event <br>
+                <strong>Time:</strong> 9:30 AM – 11:30 AM
+            </div>
+
+            <div class="session">
+                <strong>Session 2:</strong> Design Event <br>
+                <strong>Time:</strong> 12:00 PM – 2:00 PM
+            </div>
+
+            <div class="session">
+                <strong>Session 3:</strong> Quiz Event <br>
+                <strong>Time:</strong> 2:30 PM – 4:00 PM
+            </div>
+        </div>
+
+        <button type="submit">Register Now</button>
+    </form>
+</div>
+
+</body>
+</html>
